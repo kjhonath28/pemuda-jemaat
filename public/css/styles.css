@@ -1,0 +1,103 @@
+/* Pagination styling */
+.pagination {
+    font-size: 0.85rem;
+}
+
+.pagination .page-item .page-link {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    height: 32px;
+    min-width: 32px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.pagination .page-item.disabled .page-link,
+.pagination .page-item.active .page-link {
+    background-color: #343a40;
+    /* dark mode */
+    color: #fff;
+    border-color: #343a40;
+}
+
+.pagination .page-item .page-link:hover {
+    background-color: #495057;
+    color: #fff;
+}
+
+/* FIXED: Pakai ukuran tetap supaya ikon pagination tidak membesar */
+.pagination .page-link svg {
+    width: 1rem !important;
+    height: 1rem !important;
+    max-width: 1rem !important;
+    max-height: 1rem !important;
+}
+
+/* Khusus panah pagination (‹ dan ›) */
+.pagination .page-link[aria-hidden="true"],
+.pagination .page-link[rel="prev"],
+.pagination .page-link[rel="next"],
+.pagination .page-item:first-child .page-link,
+.pagination .page-item:last-child .page-link {
+    font-size: 0.75rem !important;
+    line-height: 1 !important;
+    padding: 4px 8px !important;
+    height: 30px !important;
+    width: 30px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sidebar styling */
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background: #2c3e50;
+    color: #ecf0f1;
+    z-index: 1000;
+    overflow-y: auto;
+    padding-top: 20px;
+    transition: all 0.3s ease;
+}
+
+#sidebar .nav-link {
+    padding: 10px 15px;
+    display: block;
+    color: #ecf0f1;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    transition: background 0.3s;
+}
+
+#sidebar .nav-link:hover {
+    background-color: #34495e;
+    color: #ffffff;
+}
+
+#sidebar .sidebar-header {
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-bottom: 1px solid #7f8c8d;
+}
+
+/* Main content shift */
+#main-content,
+.main-content {
+    margin-left: 220px; /* lebar sidebar */
+    padding: 20px;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* Sidebar scroll custom */
+#sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+#sidebar::-webkit-scrollbar-thumb {
+    background-color: #6c757d;
+    border-radius: 10px;
+}
